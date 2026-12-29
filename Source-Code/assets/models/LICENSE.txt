@@ -1,0 +1,19 @@
+CurioCam bundled object-detection model: catalogue_detector_v1.tflite
+Upstream artifact: lite-model_efficientdet_lite0_detection_metadata_1.tflite
+(TensorFlow Lite Task Library / MediaPipe Object Detector)
+Upstream URL: https://storage.googleapis.com/download.tensorflow.org/models/tflite/task_library/object_detection/android/lite-model_efficientdet_lite0_detection_metadata_1.tflite
+Upstream project: https://github.com/tensorflow/examples
+
+Copyright 2022 Google LLC
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
